@@ -42,3 +42,7 @@ git clone https://github.com/studio-js/lesson-design.git .claude/skills/lesson-d
 ## 관련 스킬
 
 - [lesson-build](https://github.com/studio-js/lesson-build): 설계 다음 단계인 교안 제작, 수정, 점검
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다.
